@@ -36,6 +36,11 @@
         "nguoiPhanBien": "gemini-4-hydrogen",
         "ketLuan": "BO",
         "lyDo": "Dù trich có trong ch12.chuong, đoạn này nằm trong phần TỔNG QUÁT của 'Nhóm 12.01 đến 12.07' (hạt dầu/quả có dầu), thậm chí đoạn mở đầu ngay phía trên còn tách riêng 'nhân hạt mơ, đào, mận (nhóm 12.12)' khỏi 'nhóm này'. Áp quy tắc xử lý nhiệt của 12.01–12.07 sang 12.12 là sai phạm vi; ngoài ra câu trích hoàn toàn không nhắc nhóm 20.08 nên gán neuKhong: 2008 là suy diễn/đoán mã."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: đối chiếu lại ch12.chuong, đoạn trích nằm trong phần Tổng quát điều chỉnh các nhóm 12.01 đến 12.07 (không phải câu luật áp dụng cho nhóm 12.12) và không có nội dung luật nguyên văn đề cập đến nhóm 20.08 ở vế neuKhong."
       }
     },
     {
@@ -48,6 +53,11 @@
         "nguoiPhanBien": "gemini-4-hydrogen",
         "ketLuan": "BO",
         "lyDo": "Trich chỉ là câu mô tả phạm vi bao gồm của nhóm 12.12 trong mục (C) nhom1212.nhom, hoàn toàn không đề cập nhóm 20.08 hay điều kiện chưa chế biến/bảo quản; gán neuKhong: 2008 là đoán mã (ví dụ bột phôi nhũ minh quyết thuộc 13.02 chứ không phải 20.08)."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: câu trích trong nhom1212.nhom chỉ liệt kê các thành phần của quả minh quyết thuộc nhóm 12.12 mà không có câu luật nguyên văn đề cập đến nhóm 20.08 hay điều kiện dẫn sang 2008 ở vế neuKhong."
       }
     },
     {
@@ -60,6 +70,11 @@
         "nguoiPhanBien": "gemini-4-hydrogen",
         "ketLuan": "BO",
         "lyDo": "wco.121292 là mô tả phân nhóm 6 số trong nội bộ nhóm 12.12, không phải câu luật đối chiếu ranh giới với 20.08; câu trích không nhắc 20.08 nên tự gắn neuKhong: 2008 là bịa/đoán mã ngoài văn bản nguồn (cũng vi phạm chính ghi nhận ở khongTimThay)."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: wco.121292 chỉ là mô tả phân nhóm 1212.92 trong nội bộ nhóm 12.12, không có câu luật nguyên văn dẫn chiếu sang nhóm 20.08 nên không đủ căn cứ pháp lý nguyên văn cho vế neuKhong = 2008."
       }
     },
     {
@@ -72,6 +87,11 @@
         "nguoiPhanBien": "gemini-4-hydrogen",
         "ketLuan": "BO",
         "lyDo": "Trich chỉ là câu mở đầu phạm vi mục (D) trong nhom1212.nhom, không nêu dạng tươi/ướp lạnh/đông lạnh/khô/nghiền cũng như không hề nhắc nhóm 20.08; đưa các tình tiết đó vào câu hỏi và ép neuKhong: 2008 là suy diễn sai (hàng loại trừ khỏi mục (D) đi về 06.01, 14.04, 21.01...)."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: câu trích mở đầu mục (D) trong nhom1212.nhom chỉ nêu phạm vi chung của hạt quả, nhân quả và sản phẩm rau khác thuộc nhóm 12.12 mà không có câu luật nguyên văn nhắc đến nhóm 20.08."
       }
     },
     {
@@ -103,6 +123,11 @@
           "nguon": "nhom1212.nhom",
           "trich": "Nhóm này không bao gồm các loại hạt quả hoặc các loại hạt dùng trong nghệ thuật trạm khắc (ví dụ, hạt chà là) (nhóm 14.04) và các nhân quả đã rang (thường được phân loại như các chất thay thế cà phê - nhóm 21.01)."
         }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý sửa: đối chiếu lại câu trích nguyên văn ở cuối mục (D) trong nhom1212.nhom, câu trích chỉ quy định về 'các nhân quả đã rang (thường được phân loại như các chất thay thế cà phê - nhóm 21.01)' mà không nêu cụm 'rễ rau diếp xoăn', nên sửa câu hỏi bám sát đúng đối tượng 'các nhân quả đã rang' là chính xác."
       }
     }
   ],

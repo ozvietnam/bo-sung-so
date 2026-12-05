@@ -156,6 +156,11 @@
           "nguon": "tax.18069010",
           "trich": "18069010 - - Kẹo sô cô la ở dạng viên (tablets) hoặc viên ngậm (pastilles)"
         }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý sửa: đối chiếu lại tax.18069010 trong gói nguồn của 1806, câu trích nguyên văn chỉ quy định 'Kẹo sô cô la ở dạng viên (tablets) hoặc viên ngậm (pastilles)' nên việc đổi tên fact thành 'laKeoSoCoLaODangVienHoacVienNgam' là hoàn toàn chính xác theo đúng nội dung câu trích."
       }
     }
   ],

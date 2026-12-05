@@ -43,6 +43,11 @@
           "nguon": "nhom3402.nhom",
           "trich": "(4) Xà phòng dạng dung dịch hoặc dạng phân tán trong một dung môi hữu cơ như cyclohexanol. (Dung dịch của xà phòng trong nước, có thể có một lượng nhỏ thêm vào là rượu hoặc glycerol (thường không quá 5%), là xà phòng dạng lỏng thuộc nhóm 34.01)."
         }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý sửa: việc trích liền cả hai câu tại mục (II)(A)(4) của nhom3402.nhom giúp đoạn trích có đủ căn cứ nguyên văn cho cả vế dung dịch xà phòng trong nước (34.01) và vế xà phòng dạng dung dịch hoặc phân tán trong dung môi hữu cơ (34.02)."
       }
     }
   ],
@@ -157,6 +162,11 @@
         "nguoiPhanBien": "gemini-4-carbon",
         "ketLuan": "BO",
         "lyDo": "Sai cấp và sai phạm vi: câu trích thuộc Phần (I)(1) định nghĩa đơn chất hoạt động bề mặt dạng anion (3402.31/3402.39), không phải tiêu chí chung của phân nhóm 6 số 3402.90 (vốn là chế phẩm Phần (II) gồm cả dạng không phải anion như 3402.90.13, 3402.90.19, 3402.90.93, 3402.90.99). Ngoài ra gói nguon không có câu luật phân định chế phẩm giặt rửa hỗn hợp khi nào tính là \"dạng anion\" ở bậc 8 số 3402.90.12 vs 3402.90.13 — lẽ ra phải ghi vào khongTimThay nhưng bản soạn đã bỏ sót."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: câu trích tại Phần (I)(1) của nhom3402.nhom là định nghĩa đơn chất hữu cơ hoạt động bề mặt dạng anion (3402.31/3402.39), không phải tiêu chí của phân nhóm 6 số 3402.90 (vốn bao gồm cả các chế phẩm không phải dạng anion), và gói nguồn không có câu luật phân định ranh giới bậc 8 số 3402.90.12 với 3402.90.13 ngoài tên dòng biểu."
       }
     },
     {
@@ -171,6 +181,11 @@
         "nguoiPhanBien": "gemini-4-carbon",
         "ketLuan": "BO",
         "lyDo": "Gắn tiêu chí riêng của dòng 8 số 3402.90.12 (dạng anion) lên phân nhóm 6 số 340290 làm loại sai các dòng không phải anion cùng phân nhóm (3402.90.13, .19, .93, .99) và mâu thuẫn trực tiếp với tieuChi6[9]; mặt khác tax.34029012 chỉ lặp lại tên dòng biểu trong khi loHong yêu cầu tiêu chí tách \"ngoài tên loại\" — câu luật này không có trong nguon (nhom3402.nhom Phần (II)(B), ch34.chuong, sen) nhưng khongTimThay đã bỏ sót."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: tax.34029012 chỉ là tên dòng biểu 8 số của nhánh dạng anion, việc gắn vào hs6 340290 vừa sai cấp (loại mất các dòng không phải anion trong cùng 3402.90) vừa không phải là câu luật phân định ngoài tên loại như loHong yêu cầu."
       }
     },
     {
@@ -185,6 +200,11 @@
         "nguoiPhanBien": "gemini-4-carbon",
         "ketLuan": "BO",
         "lyDo": "Gắn tiêu chí riêng của dòng 8 số 3402.90.13 (không phải dạng anion) lên hs6 340290 gây mâu thuẫn loại trừ lẫn nhau với tieuChi6[8] và loại sai các dòng dạng anion (3402.90.11, .12, .14, .91, .92, .94) khỏi 3402.90; đồng thời chỉ chép tên dòng 8 số chứ không có câu luật định lượng/định tính ngoài tên loại trong gói nguon (lỗ hổng không có câu luật ở bậc 8 số bị khongTimThay bỏ sót)."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: tax.34029013 chỉ là tên dòng biểu 8 số của nhánh loại khác, gắn lên phân nhóm 6 số 340290 gây mâu thuẫn với các dòng dạng anion trong cùng 3402.90 và cũng không cung cấp câu luật ngoài tên loại theo yêu cầu của loHong."
       }
     }
   ],

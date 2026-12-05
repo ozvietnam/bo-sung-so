@@ -11,6 +11,11 @@
         "nguoiPhanBien": "gemini-4-carbon",
         "ketLuan": "BO",
         "lyDo": "Không đúng phạm vi nhóm 54.07 và không liên quan loHong: câu trích tại ch54.chuong loại trừ \"Sợi được sử dụng để làm vệ sinh kẽ chân răng (chỉ tơ nha khoa)\" (cạnh tranh với các nhóm sợi 54.01–54.06), không phải vải dệt thoi của nhóm 54.07; trong khi loại trừ sang 59.11 của loHong đã có sẵn ở daCo.loaiTru."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: câu trích tại ch54.chuong loại trừ chỉ tơ nha khoa dạng sợi (liên quan đến các nhóm sợi 54.01–54.06 chứ không phải vải dệt thoi của nhóm 54.07) và không lấp lỗ hổng phân biệt sang nhóm 59.11."
       }
     }
   ],
@@ -49,6 +54,11 @@
         "nguoiPhanBien": "gemini-4-carbon",
         "ketLuan": "BO",
         "lyDo": "Sai đích rẽ nhánh so với chính câu trích: nguyên văn mục (c) chỉ dẫn sang cả dải \"(nhóm 55.12 đến 55.15)\", việc gán cứng neuCo = \"5512\" làm đẩy sai các loại vải dệt thoi sợi staple tổng hợp pha dưới 85% (thuộc 55.13, 55.14 hoặc 55.15) vào 55.12; gói nguon của 5407 không có câu luật ngưỡng Chương 55 để thu hẹp riêng cho 55.12 mà không tự đoán, và mục loại trừ sang 5512|5515 đã có trong daCo.loaiTru."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: câu trích nguyên văn tại nhom5407.nhom chỉ dẫn sang cả dải \"(nhóm 55.12 đến 55.15)\" nên việc gán cứng neuCo = \"5512\" không đúng với các loại vải sợi staple tổng hợp thuộc 55.13–55.15, đồng thời mục này không thuộc lỗ hổng ranh giới với nhóm 59.11."
       }
     }
   ],
@@ -74,6 +84,11 @@
           "nguon": "wco.540730",
           "trich": "540730 Fabrics, woven; from synthetic filament yarn, adhesive or thermal bonded"
         }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý sửa: câu trích nguyên văn từ wco.540730 không có cụm từ \"Theo Chú giải 9 Phần XI\", nên lược bỏ hậu tố đó khỏi tên fact giúp khớp hoàn toàn với nội dung văn bản nguồn được trích."
       }
     },
     {
@@ -111,6 +126,11 @@
           "nguon": "nhom5407.nhom",
           "trich": "- Vải dệt thoi khác, có hàm lượng sợi filament polyeste chiếm từ 85% trở lên tính theo khối lượng: 5407.61 - - Có hàm lượng sợi filament polyeste không dún chiếm từ 85% trở lên tính theo khối lượng 5407.69 - - Loại khác"
         }
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý sửa: trong nhom5407.nhom phân nhóm 5407.69 nằm dưới nhánh 1 gạch yêu cầu hàm lượng sợi filament polyeste chiếm từ 85% trở lên tính theo khối lượng (và là phần còn lại ngoài 5407.61), nên số hoá điều kiện cha hamLuongSoiFilamentPolyeste >= 85% từ nhom5407.nhom tránh làm lọt vải dưới 85% polyeste vào 5407.69."
       }
     }
   ],
