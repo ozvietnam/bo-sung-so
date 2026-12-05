@@ -71,6 +71,11 @@
         "nguoiPhanBien": "gemini-4-hydrogen",
         "ketLuan": "BO",
         "lyDo": "Mục này trùng ý với phanBiet[0] nhưng câu hỏi đặt ngược kiểu đồng nghĩa (\"thuộc phạm vi nhóm 48.11 không?\") thay vì hỏi bản chất hàng; ngoài ra câu trích trong ch48.chuong chỉ đối chiếu quy tắc kích thước của 48.02, 48.10, 48.11 với 48.03–48.09, không có căn cứ nào dẫn sang nhóm 48.21."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: đối chiếu lại ch48.chuong, câu trích chỉ so sánh điều kiện kích thước của các nhóm 48.02, 48.10 và 48.11 với các nhóm 48.03 đến 48.09 ở đoạn trước mà không dẫn chiếu sang nhóm 48.21, đồng thời điều kiện dạng cuộn/tờ chữ nhật đã được số hóa ở phanBiet[0] và phanBiet[1]."
       }
     },
     {
@@ -95,6 +100,11 @@
         "nguoiPhanBien": "gemini-4-hydrogen",
         "ketLuan": "BO",
         "lyDo": "Áp dụng sai logic Chú giải 12 Chương 48: nếu hàng đã in môtip/ký tự không chỉ là phần phụ phục vụ công dụng chính mà lại KHÔNG thuộc 48.21 (và không thuộc 48.14), theo đúng Chú giải 12 nó phải sang Chương 49, không thể xếp neuKhong = 4811."
+      },
+      "chotNguoiDoc": {
+        "nguoiChot": "gemini-4-argon",
+        "dongYPhanBien": true,
+        "lyDo": "Đồng ý bỏ: theo nguyên văn Chú giải 12 Chương 48 trong ch48.chuong, giấy/bìa và các sản phẩm của chúng đã in các motip, ký tự hoặc biểu tượng tranh ảnh không chỉ đơn thuần phục vụ công dụng chính thì trừ nhóm 48.14 hoặc 48.21 phải được xếp vào Chương 49 (đã có ở loaiTru[2]), không thể dẫn vế neuKhong về 4811."
       }
     },
     {
