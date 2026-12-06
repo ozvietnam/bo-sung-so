@@ -1,24 +1,7 @@
 {
   "nhom": "5407",
   "moHinh": "gemini-4-argon",
-  "loaiTru": [
-    {
-      "dieuKien": "Chỉ tơ nha khoa dùng làm vệ sinh kẽ chân răng, ở dạng từng cuộn riêng để bán lẻ",
-      "sangNhom": "3306",
-      "nguon": "ch54.chuong",
-      "trich": "(a) Sợi được sử dụng để làm vệ sinh kẽ chân răng (chỉ tơ nha khoa), ở dạng từng cuộn riêng để bán lẻ của nhóm 33.06.",
-      "phanBien": {
-        "nguoiPhanBien": "gemini-4-carbon",
-        "ketLuan": "BO",
-        "lyDo": "Không đúng phạm vi nhóm 54.07 và không liên quan loHong: câu trích tại ch54.chuong loại trừ \"Sợi được sử dụng để làm vệ sinh kẽ chân răng (chỉ tơ nha khoa)\" (cạnh tranh với các nhóm sợi 54.01–54.06), không phải vải dệt thoi của nhóm 54.07; trong khi loại trừ sang 59.11 của loHong đã có sẵn ở daCo.loaiTru."
-      },
-      "chotNguoiDoc": {
-        "nguoiChot": "gemini-4-argon",
-        "dongYPhanBien": true,
-        "lyDo": "Đồng ý bỏ: câu trích tại ch54.chuong loại trừ chỉ tơ nha khoa dạng sợi (liên quan đến các nhóm sợi 54.01–54.06 chứ không phải vải dệt thoi của nhóm 54.07) và không lấp lỗ hổng phân biệt sang nhóm 59.11."
-      }
-    }
-  ],
+  "loaiTru": [],
   "phanBiet": [
     {
       "hoi": "Hàng là vải dệt thoi phục vụ cho mục đích kỹ thuật (như vải dùng để rây sàng, vải lọc, vải kỹ thuật thuộc nhóm 59.11)?",
@@ -43,29 +26,12 @@
         "ketLuan": "GIU",
         "lyDo": "Trích nguyên văn mục (d) trong nhom5407.nhom, không trùng daCo.phanBiet và phân định đúng ranh giới giữa vải mành dùng làm lốp nhóm 59.02 với vải dệt thoi thuộc nhóm 54.07 (kể cả vải làm lốp xe, băng tải ở 5407.10)."
       }
-    },
-    {
-      "hoi": "Hàng là vải dệt thoi bằng sợi staple tổng hợp (thay vì bằng sợi filament tổng hợp)?",
-      "neuCo": "5512",
-      "neuKhong": "5407",
-      "nguon": "nhom5407.nhom",
-      "trich": "(c) Vải dệt thoi bằng sợi staple tổng hợp (nhóm 55.12 đến 55.15).",
-      "phanBien": {
-        "nguoiPhanBien": "gemini-4-carbon",
-        "ketLuan": "BO",
-        "lyDo": "Sai đích rẽ nhánh so với chính câu trích: nguyên văn mục (c) chỉ dẫn sang cả dải \"(nhóm 55.12 đến 55.15)\", việc gán cứng neuCo = \"5512\" làm đẩy sai các loại vải dệt thoi sợi staple tổng hợp pha dưới 85% (thuộc 55.13, 55.14 hoặc 55.15) vào 55.12; gói nguon của 5407 không có câu luật ngưỡng Chương 55 để thu hẹp riêng cho 55.12 mà không tự đoán, và mục loại trừ sang 5512|5515 đã có trong daCo.loaiTru."
-      },
-      "chotNguoiDoc": {
-        "nguoiChot": "gemini-4-argon",
-        "dongYPhanBien": true,
-        "lyDo": "Đồng ý bỏ: câu trích nguyên văn tại nhom5407.nhom chỉ dẫn sang cả dải \"(nhóm 55.12 đến 55.15)\" nên việc gán cứng neuCo = \"5512\" không đúng với các loại vải sợi staple tổng hợp thuộc 55.13–55.15, đồng thời mục này không thuộc lỗ hổng ranh giới với nhóm 59.11."
-      }
     }
   ],
   "tieuChi6": [
     {
       "hs6": "540730",
-      "fact": "laVaiDetThoiTuSoiFilamentTongHopLienKetBangKeoHoacNhietTheoChuGiai9PhanXI",
+      "fact": "laVaiDetThoiTuSoiFilamentTongHopLienKetBangKeoHoacNhiet",
       "op": "=",
       "value": true,
       "donVi": null,
@@ -107,12 +73,12 @@
     },
     {
       "hs6": "540769",
-      "fact": "hamLuongSoiFilamentPolyesteKhongDun",
-      "op": "<",
+      "fact": "hamLuongSoiFilamentPolyeste",
+      "op": ">=",
       "value": 85,
       "donVi": "%",
-      "nguon": "wco.540769",
-      "trich": "540769 Fabrics, woven; containing less than 85% by weight of non-textured polyester filaments",
+      "nguon": "nhom5407.nhom",
+      "trich": "- Vải dệt thoi khác, có hàm lượng sợi filament polyeste chiếm từ 85% trở lên tính theo khối lượng: 5407.61 - - Có hàm lượng sợi filament polyeste không dún chiếm từ 85% trở lên tính theo khối lượng 5407.69 - - Loại khác",
       "phanBien": {
         "nguoiPhanBien": "gemini-4-carbon",
         "ketLuan": "SUA",

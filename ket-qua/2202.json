@@ -3,10 +3,10 @@
   "moHinh": "gemini-4-argon",
   "loaiTru": [
     {
-      "dieuKien": "Nước, kể cả nước khoáng và nước có ga, chưa pha thêm đường hoặc chất làm ngọt khác và chưa pha hương liệu",
+      "dieuKien": "Đồ uống không chứa cồn thuộc nhóm 22.01 (như nước, kể cả nước khoáng và nước có ga, chưa pha thêm đường, chất làm ngọt khác hoặc hương liệu)",
       "sangNhom": "2201",
       "nguon": "nhom2202.nhom",
-      "trich": "Nhóm này bao gồm các loại đồ uống không chứa cồn, như định nghĩa tại Chú giải 3 của Chương này, không được phân loại vào các nhóm khác, đặc biệt là nhóm 20.09 hoặc 22.01.",
+      "trich": "Nhóm này bao gồm các loại đồ uống không chứa cồn, như định nghĩa tại Chú giải 3 của Chương này, không được phân loại vào các nhóm khác, đặc biệt là nhóm 20.09 hoặc 22.01.\n\n(A) Nước, kể cả nước khoáng và nước có ga, đã pha thêm đường hoặc chất làm ngọt khác hoặc đã pha hương liệu.",
       "phanBien": {
         "nguoiPhanBien": "gemini-4-carbon",
         "ketLuan": "SUA",
@@ -38,11 +38,11 @@
   ],
   "phanBiet": [
     {
-      "hoi": "Nước (kể cả nước khoáng và nước có ga) đã được pha thêm đường hoặc chất làm ngọt khác hoặc pha hương liệu (thay vì nước chưa pha ngọt/hương liệu thuộc nhóm 22.01)?",
+      "hoi": "Nước (kể cả nước khoáng và nước có ga) đã pha thêm đường hoặc chất làm ngọt khác hoặc đã pha hương liệu (không thuộc nhóm 22.01)?",
       "neuCo": "2202",
       "neuKhong": "2201",
       "nguon": "nhom2202.nhom",
-      "trich": "Nhóm này bao gồm các loại đồ uống không chứa cồn, như định nghĩa tại Chú giải 3 của Chương này, không được phân loại vào các nhóm khác, đặc biệt là nhóm 20.09 hoặc 22.01.",
+      "trich": "Nhóm này bao gồm các loại đồ uống không chứa cồn, như định nghĩa tại Chú giải 3 của Chương này, không được phân loại vào các nhóm khác, đặc biệt là nhóm 20.09 hoặc 22.01.\n\n(A) Nước, kể cả nước khoáng và nước có ga, đã pha thêm đường hoặc chất làm ngọt khác hoặc đã pha hương liệu.",
       "phanBien": {
         "nguoiPhanBien": "gemini-4-carbon",
         "ketLuan": "SUA",
@@ -77,7 +77,7 @@
   "tieuChi6": [
     {
       "hs6": "220210",
-      "fact": "laNuocKhoangHoacNuocCoGaPhaDuongHoacHuongLieu",
+      "fact": "laNuocKeCaNuocKhoangVaNuocCoGaCoDuongChatLamNgotHoacHuongLieu",
       "op": "=",
       "value": true,
       "donVi": null,
@@ -161,12 +161,12 @@
     },
     {
       "hs6": "220291",
-      "fact": "nongDoConTinhTheoTheTichCuaBia",
+      "fact": "nongDoConTinhTheoTheTichCuaBiaKhongCon",
       "op": "<=",
       "value": 0.5,
       "donVi": "% vol",
       "nguon": "nhom2202.nhom",
-      "trich": "(1) Bia làm từ mạch nha, nồng độ cồn tính theo thể tích giảm xuống còn 0,5% hoặc ít hơn.",
+      "trich": "(B) Bia không cồn. Nhóm này bao gồm:\n\n(1) Bia làm từ mạch nha, nồng độ cồn tính theo thể tích giảm xuống còn 0,5% hoặc ít hơn.\n\n(2) Bia gừng và bia thảo mộc, có nồng độ cồn không quá 0,5% tính theo thể tích.\n\n(3) Hỗn hợp bia và đồ uống không cồn (ví dụ, nước chanh), có nồng độ cồn không quá 0,5% tính theo thể tích.",
       "phanBien": {
         "nguoiPhanBien": "gemini-4-carbon",
         "ketLuan": "SUA",
@@ -199,25 +199,6 @@
         "nguoiPhanBien": "gemini-4-carbon",
         "ketLuan": "GIU",
         "lyDo": "Trích nguyên văn wco.220299, mô tả đúng bản chất phần bù của phân nhóm 2202.99 (đồ uống không cồn khác ngoài 2202.10, 2202.91 và trừ nước ép nhóm 20.09)."
-      }
-    },
-    {
-      "hs6": "220299",
-      "fact": "laDoUongKhongCoConKhacCoThanhPhanSuaCaCaoHoacNectar",
-      "op": "=",
-      "value": true,
-      "donVi": null,
-      "nguon": "nhom2202.nhom",
-      "trich": "(C) Các loại đồ uống không có cồn khác, trừ nước quả ép và nước rau ép thuộc nhóm 20.09.",
-      "phanBien": {
-        "nguoiPhanBien": "gemini-4-carbon",
-        "ketLuan": "BO",
-        "lyDo": "Tên fact tự thu hẹp sai phạm vi 2202.99 thành chỉ đồ uống có sữa, ca cao hoặc nectar (trong khi câu trích mục (C) không hề có các từ này, và 2202.99 còn gồm sữa đậu nành 2202.99.20, đồ uống từ nước dừa 2202.99.30, đồ uống cà phê 2202.99.40...); ranh giới chung của 2202.99 đã được tieuChi6[6] số hoá đầy đủ."
-      },
-      "chotNguoiDoc": {
-        "nguoiChot": "gemini-4-argon",
-        "dongYPhanBien": true,
-        "lyDo": "Đồng ý bỏ: câu trích mục (C) của nhom2202.nhom không chứa các từ sữa, ca cao hay nectar như trong tên fact, và việc gắn tên fact thu hẹp vào phân nhóm phần bù 2202.99 sẽ làm sót các đồ uống khác khi tieuChi6[6] đã số hoá trọn vẹn tiêu chí của 2202.99."
       }
     }
   ],
