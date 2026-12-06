@@ -62,23 +62,6 @@
       }
     },
     {
-      "hoi": "Hàng hóa có phải là giấy và bìa ở dạng cuộn hoặc dạng tờ hình chữ nhật (kể cả hình vuông) với kích thước bất kỳ thuộc phạm vi nhóm 48.11 không?",
-      "neuCo": "4811",
-      "neuKhong": "4821",
-      "nguon": "ch48.chuong",
-      "trich": "Mặt khác, các nhóm 48.02, 48.10 và 48.11 gồm giấy và bìa, ở dạng cuộn, hoặc dạng tờ hình chữ nhật (kể cả hình vuông), với kích thước bất kỳ.",
-      "phanBien": {
-        "nguoiPhanBien": "gemini-4-hydrogen",
-        "ketLuan": "BO",
-        "lyDo": "Mục này trùng ý với phanBiet[0] nhưng câu hỏi đặt ngược kiểu đồng nghĩa (\"thuộc phạm vi nhóm 48.11 không?\") thay vì hỏi bản chất hàng; ngoài ra câu trích trong ch48.chuong chỉ đối chiếu quy tắc kích thước của 48.02, 48.10, 48.11 với 48.03–48.09, không có căn cứ nào dẫn sang nhóm 48.21."
-      },
-      "chotNguoiDoc": {
-        "nguoiChot": "gemini-4-argon",
-        "dongYPhanBien": true,
-        "lyDo": "Đồng ý bỏ: đối chiếu lại ch48.chuong, câu trích chỉ so sánh điều kiện kích thước của các nhóm 48.02, 48.10 và 48.11 với các nhóm 48.03 đến 48.09 ở đoạn trước mà không dẫn chiếu sang nhóm 48.21, đồng thời điều kiện dạng cuộn/tờ chữ nhật đã được số hóa ở phanBiet[0] và phanBiet[1]."
-      }
-    },
-    {
       "hoi": "Hàng hóa có phải là giấy và bìa tự dính ở dạng cuộn hoặc dạng tờ (self-adhesive, in rolls or sheets) thuộc phân nhóm 4811.41, chưa phải là sản phẩm nhãn thuộc nhóm 48.21 không?",
       "neuCo": "4811",
       "neuKhong": "4821",
@@ -88,23 +71,6 @@
         "nguoiPhanBien": "gemini-4-hydrogen",
         "ketLuan": "GIU",
         "lyDo": "Đối chiếu wco.481141: trich khớp nguyên văn mô tả phân nhóm 481141 (giấy tự dính dạng cuộn hoặc tờ), đánh đúng trường hợp \"giấy tự dính dạng cuộn/tờ\" nêu trong loHong so với nhãn 4821."
-      }
-    },
-    {
-      "hoi": "Đối với giấy hoặc sản phẩm giấy đã in các motip, ký tự hoặc biểu tượng tranh ảnh không chỉ đơn thuần là phần phụ phục vụ công dụng chính của giấy, hàng hóa có phải là nhãn thuộc nhóm 48.21 (được giữ lại ở Chương 48 theo Chú giải 12) thay vì giấy thuộc nhóm 48.11 không?",
-      "neuCo": "4821",
-      "neuKhong": "4811",
-      "nguon": "ch48.chuong",
-      "trich": "12. Trừ các hàng hoá thuộc nhóm 48.14 hoặc 48.21, giấy, bìa, tấm xơ sợi xenlulo và các sản phẩm của chúng, đã in các motip, các ký tự hoặc biểu tượng tranh ảnh, mà không chỉ đơn thuần phục vụ cho công dụng chính của sản phẩm đó, được xếp vào Chương 49.",
-      "phanBien": {
-        "nguoiPhanBien": "gemini-4-hydrogen",
-        "ketLuan": "BO",
-        "lyDo": "Áp dụng sai logic Chú giải 12 Chương 48: nếu hàng đã in môtip/ký tự không chỉ là phần phụ phục vụ công dụng chính mà lại KHÔNG thuộc 48.21 (và không thuộc 48.14), theo đúng Chú giải 12 nó phải sang Chương 49, không thể xếp neuKhong = 4811."
-      },
-      "chotNguoiDoc": {
-        "nguoiChot": "gemini-4-argon",
-        "dongYPhanBien": true,
-        "lyDo": "Đồng ý bỏ: theo nguyên văn Chú giải 12 Chương 48 trong ch48.chuong, giấy/bìa và các sản phẩm của chúng đã in các motip, ký tự hoặc biểu tượng tranh ảnh không chỉ đơn thuần phục vụ công dụng chính thì trừ nhóm 48.14 hoặc 48.21 phải được xếp vào Chương 49 (đã có ở loaiTru[2]), không thể dẫn vế neuKhong về 4811."
       }
     },
     {

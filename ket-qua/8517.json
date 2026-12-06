@@ -28,40 +28,6 @@
       }
     },
     {
-      "hoi": "Đối với thiết bị đeo tay đa chức năng (vòng đeo tay thông minh / đồng hồ thông minh có chức năng liên lạc), chức năng chính của thiết bị có phải là truyền hoặc nhận lời nói, âm thanh, hình ảnh hoặc dữ liệu khác qua mạng không dây thay vì chức năng đồng hồ Chương 91 không?",
-      "neuCo": "8517",
-      "neuKhong": "9102",
-      "nguon": "phan85.phan",
-      "trich": "3. Trừ khi có yêu cầu cụ thể khác, các loại máy liên hợp gồm hai hoặc nhiều máy lắp ghép với nhau thành một thiết bị đồng bộ và các loại máy khác được thiết kế để thực hiện hai hay nhiều chức năng khác nhau hay bổ trợ lẫn nhau được phân loại theo bộ phận chính hoặc máy thực hiện chức năng chính.",
-      "phanBien": {
-        "nguoiPhanBien": "gemini-4-hydrogen",
-        "ketLuan": "BO",
-        "lyDo": "Mặc dù trich khớp nguyên văn Chú giải 3 Phần XVI, chú giải này chỉ điều chỉnh máy đa chức năng trong nội bộ Phần XVI (theo mục (VI) Khái quát chung Phần XVI), không áp dụng để phân định ranh giới với Chương 91 (đã loại trừ tại Chú giải 1(n) Phần XVI và thuộc phạm vi Quy tắc 3(b) không có trong gói nguồn); câu trích cũng không hề nhắc vòng đeo tay thông minh hay 9102."
-      },
-      "chotNguoiDoc": {
-        "nguoiChot": "gemini-4-argon",
-        "dongYPhanBien": true,
-        "lyDo": "Đồng ý bỏ: đối chiếu lại phan85.phan, Chú giải 3 Phần XVI chỉ điều chỉnh việc phân loại máy liên hợp hoặc máy đa chức năng trong nội bộ Phần XVI, không có câu luật nguyên văn đề cập đến Chương 91 hay nhóm 91.02 để trực tiếp phân định ranh giới 85.17 ↔ 91.02."
-      }
-    },
-    {
-      "hoi": "Thiết bị có thực hiện chức năng truyền hoặc nhận lời nói hoặc các âm thanh khác, hình ảnh hoặc các dữ liệu khác giữa hai điểm bởi sự biến đổi của dòng điện, sóng quang hoặc các sóng điện từ trong mạng không dây không?",
-      "neuCo": "8517",
-      "neuKhong": "9102",
-      "nguon": "nhom8517.nhom",
-      "trich": "Nhóm này bao gồm các thiết bị truyền hoặc nhận lời nói hoặc các âm thanh khác, hình ảnh hoặc các dữ liệu khác giữa hai điểm bởi sự biến đổi của một dòng điện hoặc sóng quang lan truyền trong mạng hữu tuyến hay là các sóng điện từ trong mạng không dây.",
-      "phanBien": {
-        "nguoiPhanBien": "gemini-4-hydrogen",
-        "ketLuan": "BO",
-        "lyDo": "Trich chỉ là câu mở đầu mô tả phạm vi nhóm 85.17 trong nhom8517.nhom, hoàn toàn không đề cập đồng hồ Chương 91 hay nhóm 91.02; việc gắn neuKhong = 9102 là suy diễn sai (thiết bị không truyền nhận tin mạng có thể thuộc nhiều nhóm khác, không đương nhiên là đồng hồ đeo tay 9102)."
-      },
-      "chotNguoiDoc": {
-        "nguoiChot": "gemini-4-argon",
-        "dongYPhanBien": true,
-        "lyDo": "Đồng ý bỏ: câu trích trong nhom8517.nhom chỉ mô tả phạm vi chung của nhóm 85.17 mà không có nội dung luật nguyên văn đề cập đến đồng hồ Chương 91 hay nhóm 91.02, nên không đủ căn cứ pháp lý nguyên văn để dẫn vế neuKhong sang 9102."
-      }
-    },
-    {
       "hoi": "Sản phẩm có phải là máy đếm thời gian (ghi thời gian) thuộc nhóm 91.06 không?",
       "neuCo": "9106",
       "neuKhong": "8517",
